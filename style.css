@@ -1,4 +1,5 @@
 
+
 * {
     margin: 0;
     padding: 0;
@@ -11,15 +12,24 @@ body {
     color: #080808;
 }
 
-.container {
-    width: 91%;
-    max-width: 1200px;
-    margin: auto;
-    border-left: 1px solid #dedede;
-    border-right: 1px solid #dedede;
-    min-height: 50vh;
+nav{
+    display: flex;
+    justify-content: space-between;
+
 }
 
+.box{
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+ul{
+    display: flex;
+    list-style: none;
+    align-items: center;
+    gap: 15px;
+}
 /* Hero Section */
 
 .hero {
@@ -33,7 +43,6 @@ body {
     flex-direction: column;
     justify-content: center;
     padding: 50px 8%;
-    border-right: 1px solid #dedede;
 }
 
 .hero-content h1 {
